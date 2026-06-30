@@ -1,0 +1,7 @@
+streamlit>=1.35.0
+Pillow>=10.3.0
+pillow-heif>=0.18.0
+numpy>=1.26.0
+vtracer>=0.6.0
+streamlit-cropper>=0.3.0
+streamlit-drawable-canvas>=0.9.3
